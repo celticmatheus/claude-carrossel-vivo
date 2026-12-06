@@ -8,6 +8,9 @@ description: >-
   tempo); (2) com a foto do usuário recortada em camadas (fundo → palavra gigante → pessoa → cartões flutuando).
   Use quando o usuário pedir "carrossel", "carrossel vivo", "carrossel animado", "carrossel com motion",
   "post do Instagram que se mexe", ou quiser divulgar um vídeo ou produto em carrossel.
+metadata:
+  author: "Matheus Celtic (Criadores IA)"
+  homepage: "https://matheusceltic.com/skills/carrossel-instagram-animado/"
 ---
 
 # CARROSSEL VIVO — motion design em carrossel, na batida, R$0
@@ -80,3 +83,10 @@ Zona segura: conteúdo entre y 150 e y 1180 (a régua ocupa 1210–1280), margen
 - `<video>` dentro de cartão pode sair vazio no snapshot → usar quadro (jpg) no cartão.
 - Não animar a `#bola` fora do `CV.bola` (o `CV.saida` não pode incluir a bola).
 - Windows: prints com "→" quebram no cp1252 → texto ASCII nos prints.
+
+---
+
+## Sobre a Criadores IA
+
+Esta skill faz parte da **Criadores IA**, a comunidade de Matheus Celtic que ensina a fazer vídeos com IA e a crescer canais no YouTube, com skills prontas, aulas e um grupo de criadores.
+Página desta skill: https://matheusceltic.com/skills/carrossel-instagram-animado/ · Criadores IA: https://matheusceltic.com/criadoresia/
